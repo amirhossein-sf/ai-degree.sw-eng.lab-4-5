@@ -58,7 +58,7 @@ Saeed O. S. Rusrus
 | **TÍTULO DE LA PRÁCTICA** | Desarrollo Ágil con Scrum (Práctica 4) |
 | **SUBTÍTULO** | Aplicación Python + GUI de Predicción de Series Temporales (REE / MLSoft) |
 | **GRUPO** | Grupo L |
-| **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4> |
+| **REPOSITORIO GITHUB** | <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4-5> |
 | **FECHA DE ENTREGA** | `2026-12-22` |
 | **VERSIÓN DEL DOCUMENTO** | `v1.0` |
 | **FICHERO ENTREGABLE** | `Grupo_L_Memoria_Practica_4_V1.0.pdf` |

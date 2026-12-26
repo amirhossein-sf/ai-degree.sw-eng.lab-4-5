@@ -22,7 +22,7 @@ html-banner:
     - label: "Tablero Taiga"
       href: "http://82.223.116.99/project/proyecto-base-gria-enso-grupo-l"
     - label: "Repositorio GitHub"
-      href: "https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4"
+      href: "https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4-5"
 
 html-footer:
   text: "Vista HTML de trabajo · Editar archivos fuente .qmd, no salidas generadas."

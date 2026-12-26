@@ -22,7 +22,7 @@ Además, `pyproject.toml` registra el marcador `integration` para aislar pruebas
 | `test_smoothing.py` | `src/models/forecast_models.py` | Unitaria (modelos) | `ExponentialSmoothing`: suavizado exponencial simple, validación de `alpha` y casos límite. | 6 |
 | `test_splitter.py` | `src/data/splitter.py` | Unitaria (datos) | División temporal por filas y por duración, orden cronológico, `parse_window_spec` y errores de división. | 11 |
 
-: Matriz de tipos de prueba automatizada {#tbl-matriz-pruebas tbl-colwidths="[20,20,14,38,8]"}
+: Matriz de tipos de prueba automatizada {#tbl-matriz-pruebas tbl-colwidths="[27,24,12,27,10]"}
 
 De forma complementaria, se comprueba manualmente el flujo completo de la US #2 en la interfaz gráfica, cubriendo tanto los casos positivos como los errores de entrada que la aplicación debe mostrar de forma controlada sin traza de excepción.
 
@@ -37,7 +37,7 @@ De forma complementaria, se comprueba manualmente el flujo completo de la US #2 
 | GUI-7 (negativo) | Carga | CSV sin columna `Hora` | Mensaje *Formato de archivo inválido: falta la columna 'Hora'.* | Comprobación manual |
 | GUI-8 (negativo) | Carga | CSV sin columna `Real` | Mensaje *Formato de archivo inválido: falta la columna obligatoria 'Real'.* | Comprobación manual |
 
-: Casos de prueba manuales de la US #2 {#tbl-casos-manuales tbl-colwidths="[14,16,18,38,14]"}
+: Casos de prueba manuales de la US #2 {#tbl-casos-manuales tbl-colwidths="[13,14,15,35,23]"}
 
 Los mensajes de los casos negativos proceden de la validación en `src/data/loader.py` (`CSVLoadError`) y la interfaz los presenta mediante `st.error`, sin exponer trazas de excepción. Las figuras siguientes muestran evidencia gráfica del flujo en la interfaz Streamlit (`docs/shared/assets/screenshots/`).
 
@@ -47,7 +47,7 @@ Los mensajes de los casos negativos proceden de la validación en `src/data/load
 
 ## Resultados de ejecución {#sec-resultados-ejecucion}
 
-La primera ejecución verde del workflow en GitHub Actions corresponde al run [`49946862786`](https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4/actions/runs/49946862786) (`2026-12-17T01:01:49Z`, PR #26, commit `6cc2eee`, Python 3.12.16), que validó la batería base con **38 pruebas en verde** (`38 passed in 3.32s`) y una cobertura inicial del **62 %** (`TOTAL 954 365 62%`).
+La primera ejecución verde del workflow en GitHub Actions corresponde al run [`49946862786`](https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4-5/actions/runs/49946862786) (`2026-12-17T01:01:49Z`, PR #26, commit `6cc2eee`, Python 3.12.16), que validó la batería base con **38 pruebas en verde** (`38 passed in 3.32s`) y una cobertura inicial del **62 %** (`TOTAL 954 365 62%`).
 
 Tras integrar la PR #27 (`ExponentialSmoothing`, rejilla ampliada a 12 candidatos e interfaz CLI), la batería completa alcanzó **49 pruebas en verde** y una cobertura total del **70 %** sobre `src/` (`TOTAL 1034 308 70%`), verificada con `pytest --cov=src --cov-report=term-missing`:
 

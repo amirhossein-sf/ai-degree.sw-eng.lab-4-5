@@ -2,7 +2,7 @@
 
 ## Enlace al Repositorio de GitHub y Acceso
 
-- **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4>
+- **Repositorio oficial del Grupo L:** <https://github.com/amirhossein-sf/ai-degree.sw-eng.lab-4-5>
 
 **Nota de acceso:** el repositorio es **público** y directamente accesible mediante el enlace anterior para su evaluación, sin necesidad de invitación previa.
 
